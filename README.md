@@ -29,7 +29,7 @@ Praticar conceitos básicos de desenvolvimento web e criar uma solução útil, 
 
 ## Como executar
 
-1. Baixe ou clone este repositório.
+1. Baixe ou copie este repositório.
 2. Abra o arquivo `index.html` em um navegador.
 3. Digite uma tarefa e clique em **Adicionar**.
 
