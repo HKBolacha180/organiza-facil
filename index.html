@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiza Fácil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Organiza Fácil</h1>
+    <p>Uma lista simples para organizar as tarefas do dia.</p>
+
+    <form id="form-tarefa">
+      <input id="nova-tarefa" type="text" placeholder="Digite uma tarefa" maxlength="80" required>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div class="resumo">
+      <span id="contador">0 tarefas pendentes</span>
+      <button id="limpar" class="secundario" type="button">Limpar concluídas</button>
+    </div>
+
+    <ul id="lista-tarefas" aria-live="polite"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
